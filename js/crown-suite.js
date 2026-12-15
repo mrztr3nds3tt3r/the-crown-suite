@@ -1,5 +1,26 @@
 (() => {
  const $ = id => document.getElementById(id);
+
+ const entry=$("crownEntry");
+ if(entry){
+  const finish=()=>{
+   if(entry.classList.contains("is-opening"))return;
+   entry.classList.add("is-opening");
+   window.setTimeout(()=>{
+    entry.classList.add("is-gone");
+    document.body.classList.remove("crown-preentry");
+    window.setTimeout(()=>entry.remove(),750);
+   },2150);
+  };
+  $("enterCrown")?.addEventListener("click",finish);
+  $("skipCrown")?.addEventListener("click",finish);
+  if(window.matchMedia("(prefers-reduced-motion: reduce)").matches){
+   entry.remove();document.body.classList.remove("crown-preentry");
+  }else{
+   window.setTimeout(finish,1800);
+  }
+ }
+
  const toast = message => { const el=$("crownToast"); if(!el)return; el.textContent=message; el.classList.add("show"); clearTimeout(toast.timer); toast.timer=setTimeout(()=>el.classList.remove("show"),2300); };
  const base={silk:125,braids:220,micro:450,lace:250};
  const names={silk:"Silk Press & Steam",braids:"Knotless & Boho Braids",micro:"Microlinks",lace:"HD Lace Install"};
