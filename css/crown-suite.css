@@ -79,7 +79,7 @@ body.crown-preentry{overflow:hidden;}
 .crown-entry-button span{color:#D99AA9;margin-left:12px;}
 .crown-entry-button:hover{background:#8B001B;border-color:#D9AAB5;transform:translateY(-2px);}
 .crown-entry-skip{border:0;background:transparent;color:#BFC1C5;text-decoration:underline;text-underline-offset:4px;font-size:9px;cursor:pointer;padding:8px;}
-.crown-door{position:absolute;z-index:3;top:0;bottom:0;width:50.2%;transform-style:preserve-3d;transition:transform 2.15s cubic-bezier(.72,0,.18,1);will-change:transform;}
+.crown-door{position:absolute;z-index:3;top:0;bottom:0;width:50.2%;transform-style:preserve-3d;transition:transform 1.05s cubic-bezier(.72,0,.18,1);will-change:transform;}
 .crown-door-left{left:0;transform-origin:left center;}
 .crown-door-right{right:0;transform-origin:right center;}
 .crown-door-panel{position:absolute;inset:0;background:linear-gradient(105deg,#080808 0%,#171518 48%,#080808 100%);border:1px solid rgba(191,193,197,.7);box-shadow:inset 0 0 0 10px #090909,inset 0 0 0 12px rgba(191,193,197,.38),inset 0 0 55px rgba(0,0,0,.95);backface-visibility:hidden;}
@@ -113,3 +113,20 @@ body:not(.crown-preentry) .crown-shell{filter:none;transform:none;pointer-events
 .crown-subpage-intro span:last-child{color:#D6AAB4;}
 .crown-page main>.crown-section,.crown-page main>.crown-concierge{padding-top:64px;padding-bottom:72px;}
 @media(max-width:650px){.crown-home-invite{padding:48px 22px 54px}.crown-subpage-intro{padding:17px 6%;font-size:7px}.crown-page main>.crown-section,.crown-page main>.crown-concierge{padding-top:48px;padding-bottom:55px}}
+
+
+/* Refined homepage signature line and streamlined signature service tabs. */
+.crown-hero-vibe-line{max-width:390px;margin:34px 0 0;color:#D7D7D9;font:italic 16px/1.65 "Playfair Display",serif;}
+.crown-service-gallery .crown-service-card{background:linear-gradient(145deg,#171719 0%,#09090a 72%);border:1px solid rgba(191,193,197,.35);box-shadow:inset 0 0 0 1px rgba(139,0,27,.16);}
+.crown-service-gallery .crown-service-card::after{background:linear-gradient(135deg,rgba(139,0,27,.2),transparent 55%);}
+.crown-service-gallery .crown-service-card img{display:none;}
+.crown-service-gallery .crown-service-card>span{color:#D9AAB5;text-shadow:none;}
+.crown-service-gallery .crown-service-card strong{color:#F5F3F0;text-shadow:none;}
+.crown-service-gallery .crown-service-card small{color:#BFC1C5;text-shadow:none;}
+.crown-service-gallery .crown-service-card b{color:#F5F3F0;border-top:1px solid rgba(191,193,197,.3);}
+.crown-service-gallery .crown-service-card b i{color:#D9AAB5;}
+.crown-service-gallery .crown-service-card:hover,.crown-service-gallery .crown-service-card.active{border-color:#8B001B;background:linear-gradient(145deg,#241116 0%,#0b0b0d 75%);box-shadow:0 10px 28px rgba(139,0,27,.16);transform:translateY(-2px);}
+.crown-entry.is-gone{opacity:0;visibility:hidden;pointer-events:none;transition:opacity .22s ease,visibility .22s;}
+.crown-shell{transition:filter .45s ease,transform .45s ease;}
+body.crown-preentry .crown-shell{filter:blur(4px);transform:scale(1.01);}
+@media(max-width:650px){.crown-hero-vibe-line{font-size:15px;margin-top:28px;}}
