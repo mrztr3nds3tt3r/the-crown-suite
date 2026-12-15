@@ -2,7 +2,10 @@
  const $ = id => document.getElementById(id);
 
  const entry=$("crownEntry");
- if(entry){
+ if(entry && new URLSearchParams(window.location.search).has("returning")){
+  entry.remove();
+  document.body.classList.remove("crown-preentry");
+ }else if(entry){
   const finish=()=>{
    if(entry.classList.contains("is-opening"))return;
    entry.classList.add("is-opening");
