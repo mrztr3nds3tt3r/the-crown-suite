@@ -29,3 +29,10 @@
 .crown-text-link,.crown-top-link{color:#BFC1C5;border-color:rgba(191,193,197,.55);}
 .crown-footer strong,.crown-signature{color:#BFC1C5;}
 @media(max-width:650px){.crown-hero-image.crown-hero-logo{min-height:350px;padding:22px}.crown-hero-logo img{max-height:340px}}
+
+/* Feature navigation: clear, rectangular links like the other demos. */
+.crown-feature-nav{position:sticky;top:0;z-index:10;display:flex;justify-content:center;gap:8px;padding:12px 5%;background:rgba(8,8,8,.97);border-bottom:1px solid rgba(191,193,197,.28);backdrop-filter:blur(12px);}
+.crown-feature-nav a{display:inline-flex;align-items:center;justify-content:center;min-height:38px;padding:0 18px;border:1px solid rgba(191,193,197,.45);color:#F5F3F0;text-decoration:none;text-transform:uppercase;font-size:9px;font-weight:600;letter-spacing:1.15px;white-space:nowrap;transition:background .2s,border-color .2s,color .2s;}
+.crown-feature-nav a:hover,.crown-feature-nav a:focus-visible{background:#8B001B;border-color:#8B001B;color:#fff;}
+@media(max-width:900px){.crown-feature-nav{justify-content:flex-start;overflow-x:auto;padding:10px 16px;scrollbar-width:thin}.crown-feature-nav a{padding:0 14px;}}
+@media(max-width:650px){.crown-feature-nav{gap:6px}.crown-feature-nav a{min-height:36px;font-size:8px;padding:0 12px}}
