@@ -29,6 +29,7 @@
  const money=n=>new Intl.NumberFormat("en-US",{style:"currency",currency:"USD",maximumFractionDigits:0}).format(n);
  const checked=id=>!!$(id)?.checked;
  function estimate(){
+  if(!$("crownPrice"))return {length:0,extras:0,total:0};
   const length=Number($("crownLength")?.value||0);
   const extras=["addonBoho","addonSteam","addonTakedown","addonTrim"].filter(checked).reduce((sum,id)=>sum+Number($(id).value),0);
   const total=base[service]+length+extras;
