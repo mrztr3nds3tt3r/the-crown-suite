@@ -10,7 +10,7 @@
     entry.classList.add("is-gone");
     document.body.classList.remove("crown-preentry");
     window.setTimeout(()=>entry.remove(),750);
-   },2150);
+   },1050);
   };
   $("enterCrown")?.addEventListener("click",finish);
   $("skipCrown")?.addEventListener("click",finish);
